@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scorelab - Analyse de matchs IA</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0b0f19;
+      color: white;
+    }
+
+    header {
+      background: #111a2e;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      color: #00ff99;
+      margin: 0;
+    }
+
+    .container {
+      padding: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .card {
+      background: #16233b;
+      padding: 20px;
+      margin: 15px 0;
+      border-radius: 10px;
+    }
+
+    .highlight {
+      color: #00ff99;
+      font-weight: bold;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      background: #00ff99;
+      color: black;
+      text-decoration: none;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111a2e;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>⚽ SCORELAB</h1>
+  <p>Analyse intelligente de matchs de football</p>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>🤖 Bot automatique</h2>
+    <p>Scorelab analyse automatiquement les matchs et sélectionne les meilleures opportunités.</p>
+  </div>
+
+  <div class="card">
+    <h2>📊 5 filtres intelligents</h2>
+    <p>
+      ✔ Défense domicile<br>
+      ✔ Attaque équipe extérieure<br>
+      ✔ Météo<br>
+      ✔ xG (Expected Goals)<br>
+      ✔ Forme récente
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>🔥 Résultat</h2>
+    <p>
+      Scorelab sélectionne uniquement les matchs à forte probabilité de succès (ex: 2-0).
+    </p>
+    <p class="highlight">PARI VALIDÉ / NO BET</p>
+  </div>
+
+  <div class="card">
+    <h2>📱 Automatisation WhatsApp</h2>
+    <p>Les analyses sont envoyées directement via WhatsApp automatiquement chaque jour.</p>
+  </div>
+
+  <div class="card" style="text-align:center;">
+    <h2>🚀 Commencer</h2>
+    <p>Rejoins Scorelab et améliore tes analyses de matchs.</p>
+    <a class="btn" href="#">Accéder au bot</a>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 Scorelab - Tous droits réservés</p>
+</footer>
+
+</body>
+</html>
